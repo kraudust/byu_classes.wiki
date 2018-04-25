@@ -5,10 +5,15 @@ My goal for this project was to control a Baxter robot to catch a ball. My resea
 Each of the blocks is discussed in the sections below.
 
 # Get 3D Ball Position
+To get the 3D ball position relative to Baxter's base frame, I made a stereo camera pair using a laptop camera and a webcam mounted to a board (so that once I found a calibration between the two cameras, it wouldn't change). The setup is shown in the image below where 'B' is the baxter base frame, 'RC' is the right camera frame, and 'LC' is the left camera frame (note that the frames in the image are not necessarily oriented as shown, but are in the correct cartesian positions).
+
+![](https://github.com/kraudust/byu_classes/blob/master/robotic_vision/final_project/bax_frames.png)
+
+I used the following steps to calibrate the cameras and get 3D data:
+1. Calibrate each individual camera using the instructions and repository provided [here](https://github.com/pmarke/camera_calibration). From this you should get a calibration matrix K and distortion parameters d for each camera.
+2. 
 # Update Ball Trajectory
 # Predict Ball Catch Location
 # Determine Desired Joint Angles
 # Command Robot
-
-![](https://github.com/kraudust/byu_classes/blob/master/robotic_vision/final_project/bax_frames.png)
 
