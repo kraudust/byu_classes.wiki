@@ -1,3 +1,3 @@
 # Project Introduction and Problem Statement
-![Cheers](https://plus.google.com/photos/104148112015576304617/album/6548467582583678545/6548467584640130290?authkey=COyIvMP5rOSJ-QE)
+![Baxter](https://github.com/kraudust/byu_classes/blob/master/robotic_vision/final_project/IMG_20180425_120727.jpg)
 
