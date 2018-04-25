@@ -11,7 +11,8 @@ To get the 3D ball position relative to Baxter's base frame, I made a stereo cam
 
 I used the following steps to calibrate the cameras and get 3D data:
 1. Calibrate each individual camera using the instructions and repository provided [here](https://github.com/pmarke/camera_calibration). From this you should get a calibration matrix K and distortion parameters d for each camera.
-2. 
+2. Calibrate the stereo pair using ROS by following the instructions [here](http://wiki.ros.org/camera_calibration/Tutorials/StereoCalibration). Note that in this case, I wasn't using synchronized stereo cameras, so I had to pass the following arguments: --approximate=0.01 (this makes it so it uses the closest time stamped images from each camera for the calibration) and --no-service-check (this disables the check for set_camera_info services at startup. This calibration gives you a rotation R and translation T between the two cameras (in this case it gives you the transform to move you from the right camera frame into the left camera frame).
+3.  
 # Update Ball Trajectory
 # Predict Ball Catch Location
 # Determine Desired Joint Angles
